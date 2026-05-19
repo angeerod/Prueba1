@@ -5,6 +5,7 @@
   "main": "index.js",
   "scripts": {
     "dev": "servor src",
+"deploy": "gh-pages -d src",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
@@ -19,6 +20,7 @@
   },
   "type": "module",
   "devDependencies": {
+    "gh-pages": "^6.3.0",
     "servor": "^4.0.2"
   }
 }
